@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "bilalcraft",
+  "version": "${version}",
+  "name": "Bilal Katana",
+  "description": "Adds a katana with 10 attack damage and 10 splash damage.",
+  "authors": [
+    "Bilal"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.bilal.bilalcraft.BilalCraft"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
