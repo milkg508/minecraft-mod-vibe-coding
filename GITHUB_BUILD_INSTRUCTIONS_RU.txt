@@ -1,0 +1,30 @@
+BILAL KATANA — КАК ПОЛУЧИТЬ ГОТОВЫЙ JAR ЧЕРЕЗ GITHUB
+
+1. Зайди на https://github.com и создай новый пустой репозиторий.
+2. Назови его, например: bilal-katana
+3. Распакуй этот ZIP.
+4. Загрузи ВЕСЬ КОНТЕНТ папки BilalKatana_Fabric_1.21.1 в корень репозитория.
+   Важно: папка .github тоже должна загрузиться.
+5. Открой вкладку Actions.
+6. Слева выбери "Build Bilal Katana".
+7. Нажми "Run workflow" -> "Run workflow".
+8. После завершения сборки открой этот запуск.
+9. Внизу страницы появится Artifacts:
+      bilal-katana-1.21.1
+10. Скачай artifact ZIP и распакуй его.
+11. Внутри будет готовый .jar.
+12. Положи игровой .jar в:
+      %appdata%\.minecraft\mods
+
+Для запуска также нужны:
+- Minecraft Java Edition 1.21.1
+- Fabric Loader 1.21.1
+- Fabric API для 1.21.1
+
+Команда для проверки предмета:
+    /give @s bilalcraft:katana
+
+ВАЖНО:
+В build/libs Gradle может создать два jar-файла:
+- обычный remapped jar — НУЖЕН ДЛЯ ИГРЫ
+- *-sources.jar — исходники, В ИГРУ НЕ КЛАСТЬ
